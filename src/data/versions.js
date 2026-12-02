@@ -213,10 +213,6 @@ function addOpenRole(d, managerId, { id, title, note }) {
   addReport(d, managerId, { id, name: 'TBD', title, note })
 }
 
-// When an open role is to be filled, as the card words it, with the icon that
-// goes beside it (see NOTE_ICONS in PersonCard).
-const NOW = { text: 'Immediate hire', icon: 'bolt' }
-
 // ── Layout helpers ─────────────────────────────────────────────────────────
 // Reporting line and visual placement are separate concerns (see org.js), so
 // a version that re-parents someone usually has to say where they now render.
@@ -450,7 +446,6 @@ export function buildOrg() {
   addOpenRole(d, 'kelly-burke', {
     id: 'tbd-marketing-manager-community-events',
     title: 'Marketing Manager, Events & Operations',
-    note: NOW,
   })
 
   // ── Engineering ──────────────────────────────────────────────────────
@@ -468,7 +463,7 @@ export function buildOrg() {
   move(d, 'armando-duran', 'antonio-chavez')
   move(d, 'josh-joson', 'antonio-chavez')
 
-  addReport(d, 'tyler-ewing', {
+  addReport(d, 'jade-ornelas', {
     id: 'ellie-kweon',
     name: 'Ellie Kweon',
     title: 'Associate Engineer',
@@ -479,7 +474,6 @@ export function buildOrg() {
     'mike-berse',
     'jade-ornelas',
     'josh-oiknine',
-    'ellie-kweon',
   ])
   orderReports(d, 'antonio-chavez', ['alejandro-zaizar', 'vincent-mendiola', 'armando-duran', 'josh-joson'])
 
