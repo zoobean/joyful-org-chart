@@ -216,9 +216,6 @@ function addOpenRole(d, managerId, { id, title, note }) {
 // When an open role is to be filled, as the card words it, with the icon that
 // goes beside it (see NOTE_ICONS in PersonCard).
 const NOW = { text: 'Immediate hire', icon: 'bolt' }
-const LATER = { text: '2027 hire once cashflow positive', icon: 'hourglass' }
-const TBD_2027 = { text: '2027 TBD hires', icon: 'calendar' }
-const TBD_2026_OR_2027 = { text: '2026 and/or 2027 TBD hires', icon: 'calendar' }
 
 // ── Layout helpers ─────────────────────────────────────────────────────────
 // Reporting line and visual placement are separate concerns (see org.js), so
@@ -434,22 +431,9 @@ export function buildOrg() {
   // operations, which carries Joe along beneath her.
   addGroupTeam(d, 'lainey-franks', { id: 'pals-sales', name: 'PALS Sales', head: 'jillian-tweet' })
 
-  // Open roles for Hopp's two groups: each is one card standing for several
-  // hires, and sits at the foot of its group's column.
-  addOpenRole(d, 'dave-hopp', {
-    id: 'tbd-account-executives',
-    title: 'Account Executive(s)',
-    note: TBD_2026_OR_2027,
-  })
-  addOpenRole(d, 'dave-hopp', {
-    id: 'tbd-business-development-reps',
-    title: 'Business Development Representative(s)',
-    note: TBD_2027,
-  })
-
   setGroupColumns(d, 'dave-hopp', [
-    ['coley-martin', 'don-giacomini', 'lindsey-hill', 'tbd-account-executives'],
-    ['lauren-brami', 'michael-kideckel', 'tbd-business-development-reps'],
+    ['coley-martin', 'don-giacomini', 'lindsey-hill'],
+    ['lauren-brami', 'michael-kideckel'],
   ])
 
   // Only now is Ian childless and safe to drop without taking anyone with him.
@@ -484,15 +468,10 @@ export function buildOrg() {
   move(d, 'armando-duran', 'antonio-chavez')
   move(d, 'josh-joson', 'antonio-chavez')
 
-  addOpenRole(d, 'tyler-ewing', {
-    id: 'tbd-associate-engineer',
+  addReport(d, 'tyler-ewing', {
+    id: 'ellie-kweon',
+    name: 'Ellie Kweon',
     title: 'Associate Engineer',
-    note: NOW,
-  })
-  addOpenRole(d, 'tyler-ewing', {
-    id: 'tbd-senior-engineer',
-    title: 'Senior Engineer',
-    note: LATER,
   })
 
   orderReports(d, 'tyler-ewing', [
@@ -500,8 +479,7 @@ export function buildOrg() {
     'mike-berse',
     'jade-ornelas',
     'josh-oiknine',
-    'tbd-associate-engineer',
-    'tbd-senior-engineer',
+    'ellie-kweon',
   ])
   orderReports(d, 'antonio-chavez', ['alejandro-zaizar', 'vincent-mendiola', 'armando-duran', 'josh-joson'])
 
