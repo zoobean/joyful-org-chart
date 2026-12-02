@@ -469,17 +469,6 @@ export function buildOrg() {
     note: NOW,
   })
 
-  addOpenRole(d, 'akshat-khandelwal', {
-    id: 'tbd-finance-controller',
-    title: 'Finance Controller',
-    note: NOW,
-  })
-  addOpenRole(d, 'akshat-khandelwal', {
-    id: 'tbd-junior-financial-operations',
-    title: 'Junior Financial Operations',
-    note: LATER,
-  })
-
   // ── Engineering ──────────────────────────────────────────────────────
   // Stated as its finished shape. Everyone keeps their existing title.
   // Rachel's role is removed outright. orderReports checks each list is
@@ -539,16 +528,16 @@ export function buildOrg() {
   matchTitle(d, 'lauren-hantzes', ['tammy-mcintyre'])
   move(d, 'kelly-williams', 'lauren-hantzes')
   move(d, 'stella-bromley', 'tammy-mcintyre')
-  addOpenRole(d, 'shaun-conway', {
-    id: 'tbd-associate-ssm',
-    title: 'Associate School Success Manager(s)',
-    note: NOW,
+  addReport(d, 'shaun-conway', {
+    id: 'kerry-ryffel',
+    name: 'Kerry Ryffel',
+    title: 'Associate School Success Manager',
   })
 
   orderReports(d, 'shaun-conway', [
     'lauren-hantzes',
     'tammy-mcintyre',
-    'tbd-associate-ssm',
+    'kerry-ryffel',
     'cleo-joyce',
     'camille-perez',
   ])
@@ -564,7 +553,7 @@ export function buildOrg() {
   // Client Success splits into two columns like Sales: the school success
   // leads and their open seat, then the two teams that moved in above.
   regroup(d, 'school-client-success', [
-    ['lauren-hantzes', 'tammy-mcintyre', 'tbd-associate-ssm'],
+    ['lauren-hantzes', 'tammy-mcintyre', 'kerry-ryffel'],
     ['cleo-joyce', 'camille-perez'],
   ])
 

@@ -48,7 +48,7 @@ export const org = p('felix-lloyd', 'Felix Lloyd', 'CEO', [
       p('sophie-houghton', 'Sophie Houghton', 'Marketing Designer'),
     ]),
     p('akshat-khandelwal', 'Akshat Khandelwal', 'Sr. Director of Business Operations', [
-      p('alex-burnsides', 'Alex Burnsides', 'Revenue Enablement & Ops Manager'),
+      p('alex-burnsides', 'Alex Burnsides', 'Sales Enablement Manager'),
       p('katlin-williams', 'Katlin Williams', 'Hubspot Specialist'),
       p('troy-pender', 'Troy Pender', 'Business Operations Manager'),
     ]),
