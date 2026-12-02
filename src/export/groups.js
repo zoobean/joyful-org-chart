@@ -77,7 +77,7 @@ export const GROUPS = [
     columns: [
       ['antonio-chavez'],
       ['mike-berse', 'jade-ornelas', 'josh-oiknine'],
-      ['tbd-associate-engineer', 'tbd-senior-engineer'],
+      ['ellie-kweon'],
     ],
   },
   {
@@ -104,7 +104,7 @@ export const GROUPS = [
       ['don-giacomini'],
       ['lauren-brami'],
       ['michael-kideckel'],
-      ['lindsey-hill', 'tbd-account-executives', 'tbd-business-development-reps'],
+      ['lindsey-hill'],
     ],
   },
   {
@@ -121,7 +121,7 @@ export const GROUPS = [
       ['coley-martin', 'don-giacomini'],
       ['lauren-brami'],
       ['michael-kideckel'],
-      ['lindsey-hill', 'tbd-account-executives', 'tbd-business-development-reps'],
+      ['lindsey-hill'],
     ],
   },
   {
