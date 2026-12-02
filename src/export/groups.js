@@ -37,7 +37,7 @@ const SALES_PEOPLE = {
 const CS_COLUMNS = [
   ['lauren-hantzes'],
   ['tammy-mcintyre'],
-  ['tbd-associate-ssm'],
+  ['kerry-ryffel'],
   ['cleo-joyce'],
   ['camille-perez'],
 ]
@@ -151,8 +151,6 @@ export const GROUPS = [
     boss: 'lainey-franks',
     team: 'business-operations',
     columns: [
-      ['alex-burnsides', 'katlin-williams', 'troy-pender'],
-      ['tbd-finance-controller', 'tbd-junior-financial-operations'],
-    ],
+      ['alex-burnsides', 'katlin-williams', 'troy-pender'],    ],
   },
 ]
