@@ -367,7 +367,8 @@ export function buildOrg() {
 
   // Product Support moves from Kelly Hiser to Shaun, led by Camille with Simon
   // under her (Simon moves up from Jenny; Camille has no reports of her own in
-  // the base data). Amber stays a direct report of Moni. Brooke's role
+  // the base data). Amber stays a direct report of Moni, retitled below.
+  // Brooke's role
   // is gone with no replacement, and Jenny reports to Kelly. Elizabeth stays
   // in Product as the Senior Product Manager, last of Kelly's reports.
   remove(d, 'brooke-keene')
@@ -488,6 +489,7 @@ export function buildOrg() {
   // so that is a TBD card for their names, not an open role: no hire note.
   remove(d, 'emily-peterson')
   retitle(d, 'camille-perez', 'Team Lead - Implementation and Support')
+  retitle(d, 'amber-mitchell', 'Content & Metadata Manager')
   retitle(d, 'simon-desalvo', 'Product Support Manager')
   addReport(d, 'camille-perez', {
     id: 'tbd-product-support-specialists',
