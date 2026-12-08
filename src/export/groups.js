@@ -102,8 +102,8 @@ export const GROUPS = [
     columns: [
       ['coley-martin'],
       ['don-giacomini'],
-      ['lauren-brami'],
       ['michael-kideckel'],
+      ['lauren-brami'],
       ['lindsey-hill'],
     ],
   },
@@ -119,8 +119,8 @@ export const GROUPS = [
     frame: { width: 494, height: 250 },
     columns: [
       ['coley-martin', 'don-giacomini'],
-      ['lauren-brami'],
       ['michael-kideckel'],
+      ['lauren-brami'],
       ['lindsey-hill'],
     ],
   },
