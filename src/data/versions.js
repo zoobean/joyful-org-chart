@@ -429,8 +429,13 @@ export function buildOrg() {
 
   setGroupColumns(d, 'dave-hopp', [
     ['coley-martin', 'don-giacomini', 'lindsey-hill'],
-    ['lauren-brami', 'michael-kideckel'],
+    ['michael-kideckel', 'lauren-brami'],
   ])
+
+  // Michael and Lauren trade places, and both are simply the Manager of the
+  // Business Development Team now. Each keeps their own reports.
+  retitle(d, 'michael-kideckel', 'Manager of Business Development Team')
+  retitle(d, 'lauren-brami', 'Manager of Business Development Team')
 
   // Only now is Ian childless and safe to drop without taking anyone with him.
   remove(d, 'ian-singer')
