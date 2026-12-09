@@ -409,13 +409,13 @@ export function buildOrg() {
     ['amanda-taylor', 'Associate Account Executive'],
   ])
   assignTeam(d, 'jillian-tweet', [['joe-barrette', 'Account Executive']])
-  assignTeam(d, 'lauren-brami', [
+  assignTeam(d, 'michael-kideckel', [
     ['haven-gotham', 'Senior BDR'],
     ['andrea-mullon', 'BDR'],
     ['esmy-clavel', 'BDR'],
     ['steven-dimiceli', 'BDR'],
   ])
-  assignTeam(d, 'michael-kideckel', [
+  assignTeam(d, 'lauren-brami', [
     ['ciera-baker', 'BDR'],
     ['amanda-garner', 'Associate BDR'],
     ['akua-peprah', 'Associate BDR'],
@@ -433,7 +433,7 @@ export function buildOrg() {
   ])
 
   // Michael and Lauren trade places, and both are simply the Manager of the
-  // Business Development Team now. Each keeps their own reports.
+  // Business Development Team now. Their teams are swapped too (above).
   retitle(d, 'michael-kideckel', 'Manager of Business Development Team')
   retitle(d, 'lauren-brami', 'Manager of Business Development Team')
 
