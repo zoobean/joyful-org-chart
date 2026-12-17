@@ -505,7 +505,9 @@ export function buildOrg() {
   matchTitle(d, 'lauren-hantzes', ['tammy-mcintyre'])
   move(d, 'kelly-williams', 'lauren-hantzes')
   move(d, 'stella-bromley', 'tammy-mcintyre')
-  addReport(d, 'shaun-conway', {
+  // Danysha is a team lead under Lauren, with Kerry reporting to her.
+  retitle(d, 'danysha-ligon', 'Team Lead - School Success')
+  addReport(d, 'danysha-ligon', {
     id: 'kerry-ryffel',
     name: 'Kerry Ryffel',
     title: 'Associate School Success Manager',
@@ -514,7 +516,6 @@ export function buildOrg() {
   orderReports(d, 'shaun-conway', [
     'lauren-hantzes',
     'tammy-mcintyre',
-    'kerry-ryffel',
     'cleo-joyce',
     'camille-perez',
   ])
@@ -524,9 +525,9 @@ export function buildOrg() {
   orderReports(d, 'camille-perez', ['simon-desalvo', 'tbd-product-support-specialists'])
 
   // Client Success splits into two columns like Sales: the school success
-  // leads and their open seat, then the two teams that moved in above.
+  // leads, then the two teams that moved in above.
   regroup(d, 'school-client-success', [
-    ['lauren-hantzes', 'tammy-mcintyre', 'kerry-ryffel'],
+    ['lauren-hantzes', 'tammy-mcintyre'],
     ['cleo-joyce', 'camille-perez'],
   ])
 
