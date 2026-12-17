@@ -37,7 +37,6 @@ const SALES_PEOPLE = {
 const CS_COLUMNS = [
   ['lauren-hantzes'],
   ['tammy-mcintyre'],
-  ['kerry-ryffel'],
   ['cleo-joyce'],
   ['camille-perez'],
 ]
